@@ -10,10 +10,10 @@ const app: Application = express();
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-app.use(globalErrorHandler);
+
 app.use("/api/auth", authRoutes);
 app.use("/api/issues", issueRoutes);
-
+app.use(globalErrorHandler);
 
 
 export default app;
