@@ -5,7 +5,11 @@ dotenv.config({
     path: path.join(process.cwd(),".env")
 });
 
-const confiq ={
+const config ={
+      port: Number(process.env.PORT),
     connection_string:process.env.connectionString as string,
+    secret:process.env.JWT_SECRET,
+     node_env: process.env.NODE_ENV,
+   
 }
-export default confiq;
+export default config;
